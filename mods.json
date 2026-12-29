@@ -1,0 +1,34 @@
+{
+  "mods": [
+    {
+      "id": "clapeds-worker",
+      "type": "mod",
+      "title": "Clapeds Worker",
+      "text": "Three bots in one mod: the miner clears an area, the builder builds schematics (needs Litematica) and the storekeeper sorts your chests. Press H in the game. Many servers forbid bots, so check the rules first.",
+      "author": "Claped",
+      "icon": "mods/clapeds-worker.png",
+      "tags": [
+        "bots",
+        "building",
+        "storage"
+      ],
+      "versions": [
+        {
+          "number": "1.2.0",
+          "date": "2026-12-29",
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "file": "mods/clapeds-worker-1.2.0.jar",
+          "sha512": "50dbd66678e271e1d5720058361f7ef7151caaf26f2b67be6b04ae3735083c2758431f4e32e23cabdcb054b5dda5bee381ea931545155131ac34e3910905291f",
+          "needs": [
+            "P7dR8mSH"
+          ]
+        }
+      ]
+    }
+  ]
+}
