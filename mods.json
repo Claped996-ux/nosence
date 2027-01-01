@@ -14,6 +14,21 @@
       ],
       "versions": [
         {
+          "number": "1.3.0",
+          "date": "2027-01-01",
+          "minecraft": [
+            "26.2"
+          ],
+          "loaders": [
+            "fabric"
+          ],
+          "file": "mods/clapeds-worker-1.3.0.jar",
+          "sha512": "d0a655b7d26a8e39733ede265384937e0910f807f102b28200cc94269dcba5343b842002c1016e5e76f268aad9d92eb8a70ffc1cc331548695ac56dee4afbf5c",
+          "needs": [
+            "P7dR8mSH"
+          ]
+        },
+        {
           "number": "1.2.0",
           "date": "2026-12-29",
           "minecraft": [
